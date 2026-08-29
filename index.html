@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DML's Unique Cut — premium barbing, shaving, hair tinting and home service.">
+  <title>DML's Unique Cut | Premium Barbing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">DML<span>'S</span> UNIQUE CUT</a>
+    <button class="menu" aria-label="Open menu">☰</button>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 48%,rgba(0,0,0,.28) 100%),url('dml-flyer.png');">
+      <div class="hero-content">
+        <p class="eyebrow">PRECISION • STYLE • CONFIDENCE</p>
+        <h1>Every cut.<br><span>One unique finish.</span></h1>
+        <p class="hero-text">More Than A Cut, It's A Statement. Quality service, hygienic standards and always on point.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#booking">Book an Appointment</a>
+          <a class="btn secondary" href="#services">View Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2>Our Services</h2>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">✂</div><h3>Barbing</h3><p>Clean, sharp and personalized haircuts that match your style.</p></article>
+        <article class="card"><div class="icon">◒</div><h3>Shaving</h3><p>Neat grooming with attention to detail and a polished finish.</p></article>
+        <article class="card"><div class="icon">✦</div><h3>Hair Tinting</h3><p>Add a fresh touch to your look with professional hair tinting.</p></article>
+        <article class="card"><div class="icon">⌂</div><h3>Home Service</h3><p>Get your grooming done at your preferred location by appointment.</p></article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section dark-section">
+      <div class="section-heading">
+        <p class="eyebrow">THE DML STYLE BOOK</p>
+        <h2>Pick Your Look.</h2>
+        <p>From clean Nigerian low cuts to modern fades, waves and textured Afro styles, choose a look and book your appointment.</p>
+      </div>
+
+      <div class="filter-row">
+        <button class="filter active" data-filter="all">All Styles</button>
+        <button class="filter" data-filter="fade">Fades</button>
+        <button class="filter" data-filter="afro">Afro & Texture</button>
+        <button class="filter" data-filter="waves">Waves</button>
+        <button class="filter" data-filter="design">Designs</button>
+        <button class="filter" data-filter="classic">Classic</button>
+      </div>
+
+      <div class="style-grid">
+        <article class="style-card" data-category="fade afro">
+          <div class="style-art afro-taper"><span>01</span></div>
+          <div class="style-info"><h3>Low Taper Afro</h3><p>Natural volume + clean temple and neckline taper.</p></div>
+        </article>
+        <article class="style-card" data-category="fade">
+          <div class="style-art mid-fade"><span>02</span></div>
+          <div class="style-info"><h3>Mid Fade</h3><p>A balanced fade with a crisp finish.</p></div>
+        </article>
+        <article class="style-card" data-category="waves">
+          <div class="style-art waves"><span>03</span></div>
+          <div class="style-info"><h3>360 Waves</h3><p>Clean wave pattern with a sharp line-up.</p></div>
+        </article>
+        <article class="style-card" data-category="fade design">
+          <div class="style-art burst"><span>04</span></div>
+          <div class="style-info"><h3>Burst Fade</h3><p>Curved fade around the ear with optional design.</p></div>
+        </article>
+        <article class="style-card" data-category="fade afro">
+          <div class="style-art textured"><span>05</span></div>
+          <div class="style-info"><h3>Textured Crop</h3><p>Short textured top with a modern taper.</p></div>
+        </article>
+        <article class="style-card" data-category="fade design">
+          <div class="style-art hard-part"><span>06</span></div>
+          <div class="style-info"><h3>Hard Part Fade</h3><p>Defined part with a clean fade and line-up.</p></div>
+        </article>
+        <article class="style-card" data-category="classic">
+          <div class="style-art lowcut"><span>07</span></div>
+          <div class="style-info"><h3>Classic Low Cut</h3><p>Simple, neat and easy to maintain.</p></div>
+        </article>
+        <article class="style-card" data-category="fade afro">
+          <div class="style-art high-top"><span>08</span></div>
+          <div class="style-info"><h3>High Top Afro</h3><p>Bold height with a clean tapered perimeter.</p></div>
+        </article>
+        <article class="style-card" data-category="fade design">
+          <div class="style-art mohawk"><span>09</span></div>
+          <div class="style-info"><h3>Mohawk Fade</h3><p>Statement shape for a standout look.</p></div>
+        </article>
+        <article class="style-card" data-category="classic">
+          <div class="style-art kids"><span>10</span></div>
+          <div class="style-info"><h3>Kids' Cut</h3><p>Clean, neat styles for younger clients.</p></div>
+        </article>
+        <article class="style-card" data-category="classic">
+          <div class="style-art beard"><span>11</span></div>
+          <div class="style-info"><h3>Cut + Beard</h3><p>Sharp haircut finished with a neat beard line.</p></div>
+        </article>
+        <article class="style-card" data-category="waves design">
+          <div class="style-art line-up"><span>12</span></div>
+          <div class="style-info"><h3>Line-Up & Design</h3><p>Precision edging with a custom razor design.</p></div>
+        </article>
+      </div>
+
+      <div class="flyer-showcase">
+        <img src="dml-flyer.png" alt="DML's Unique Cut official flyer">
+        <div>
+          <p class="eyebrow">OUR PROMISE</p>
+          <h3>More Than A Cut, It's A Statement.</h3>
+          <p>Quality service • Hygienic standards • Always on point</p>
+          <a class="btn primary" href="#booking">Choose Your Style</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div>
+        <p class="eyebrow">ABOUT DML'S</p>
+        <h2>More than a haircut.</h2>
+      </div>
+      <p>DML's Unique Cut is built around clean work, attention to detail and customer satisfaction. Whether you're getting a regular cut, a fresh shave, a tint or a home service, the goal is simple: leave looking and feeling your best.</p>
+    </section>
+
+    <section class="section why-us">
+      <div class="section-heading">
+        <p class="eyebrow">WHY DML'S</p>
+        <h2>Built for the Nigerian client.</h2>
+      </div>
+      <div class="benefits">
+        <div><strong>01</strong><h3>Precision</h3><p>Sharp lines, clean blends and attention to the small details.</p></div>
+        <div><strong>02</strong><h3>Hygiene</h3><p>A clean grooming experience is part of the service.</p></div>
+        <div><strong>03</strong><h3>Convenience</h3><p>Visit the shop or request a home service by appointment.</p></div>
+        <div><strong>04</strong><h3>Personal Style</h3><p>Bring a reference photo and we'll work toward the finish you want.</p></div>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="section-heading">
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2>Book. Sit. Get Fresh.</h2>
+      </div>
+      <div class="steps">
+        <div><span>1</span><h3>Choose a style</h3><p>Pick from the style book or send your own reference.</p></div>
+        <div><span>2</span><h3>Book on WhatsApp</h3><p>Select your service, date and preferred time.</p></div>
+        <div><span>3</span><h3>Get the DML finish</h3><p>Show up and leave with a clean, confident look.</p></div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="section-heading">
+        <p class="eyebrow">QUICK ANSWERS</p>
+        <h2>FAQs</h2>
+      </div>
+      <details><summary>Where are you located?</summary><p>LASU, Epe, Lagos State.</p></details>
+      <details><summary>Do you offer home service?</summary><p>Yes. Home service is available by appointment.</p></details>
+      <details><summary>How do I book?</summary><p>Fill the booking form below. It will open WhatsApp with your appointment details.</p></details>
+      <details><summary>Can I request a haircut I don't see here?</summary><p>Yes. Send your reference photo on WhatsApp and ask about availability.</p></details>
+    </section>
+
+    <section id="booking" class="section booking">
+      <div class="section-heading">
+        <p class="eyebrow">RESERVE YOUR SPOT</p>
+        <h2>Book an Appointment</h2>
+      </div>
+      <form id="bookingForm">
+        <input id="name" type="text" placeholder="Your name" required>
+        <input id="phone" type="tel" placeholder="Phone / WhatsApp number" required>
+        <select id="service" required>
+          <option value="">Choose a service</option>
+          <option>Barbing</option>
+          <option>Shaving</option>
+          <option>Hair Tinting</option>
+          <option>Home Service</option>
+        </select>
+        <input id="date" type="date" required>
+        <input id="time" type="time" required>
+        <button class="btn primary" type="submit">Send Booking Request</button>
+      </form>
+      <p class="note">The booking button opens WhatsApp with the customer's details. Add your WhatsApp number in <code>script.js</code>.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Let's get you fresh.</h2>
+      </div>
+      <div class="contact-grid">
+        <a href="https://wa.me/2347067588029" target="_blank" rel="noopener">WhatsApp<br><span>Chat with us</span></a>
+        <a href="tel:+2347067588029">Call<br><span>+234 706 758 8029</span></a>
+        <div>Location<br><span>LASU, Epe, Lagos State</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>DML'S UNIQUE CUT</strong>
+    <p>Premium grooming. Unique finish.</p>
+    <small>© <span id="year"></span> DML's Unique Cut. All rights reserved.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
